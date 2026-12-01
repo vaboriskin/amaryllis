@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import Button from '../../components/Button/Button'
 import { useAppointmentModal } from '../../components/Layout/Layout'
 import { servicesData } from '../../data/services'
-import orangeOctoberImage from '../../assets/images/backgrounds/orange-october-2026.jpg'
+import newYearMarathonImage from '../../assets/images/backgrounds/new-year-marathon-2026.jpg'
 import './Home.css'
 
 const Home: React.FC = () => {
@@ -72,27 +72,27 @@ const Home: React.FC = () => {
         </div>
       </section>
 
-      {/* October promotion */}
-      <section className="promotion-section" aria-labelledby="orange-october-title">
+      {/* New Year promotion */}
+      <section className="promotion-section" aria-labelledby="new-year-marathon-title">
         <div className="container">
           <div className="promotion-card">
             <div className="promotion-image-wrap">
               <img
                 className="promotion-image"
-                src={orangeOctoberImage}
-                alt="Осенняя акция медицинской клиники «Амариллис»"
+                src={newYearMarathonImage}
+                alt="Предновогодний марафон массажа в медицинской клинике «Амариллис»"
               />
             </div>
             <div className="promotion-content">
-              <p className="promotion-eyebrow">Осень — время скидок 🍁</p>
-              <h2 id="orange-october-title" className="promotion-title">Оранжевый октябрь</h2>
-              <p className="promotion-dates">С 01 по 31 октября 2026 года</p>
+              <p className="promotion-eyebrow">Массаж · Амариллис 🎄</p>
+              <h2 id="new-year-marathon-title" className="promotion-title">Предновогодний марафон</h2>
+              <p className="promotion-dates">С 01 по 19 декабря 2026 года</p>
               <p className="promotion-offer">
-                <strong>4 массажа + 1 в подарок</strong>
-                <span>Предложение ограничено</span>
+                <strong>3 массажа + 1 массаж ног в подарок</strong>
+                <span>30 минут массажа ног — в подарок</span>
               </p>
               <p className="promotion-description">
-                Необходима предварительная запись по телефону.
+                Ваши ножки всё успеют и будут очень довольны. Необходима предварительная запись.
               </p>
               <div className="promotion-buttons">
                 <button onClick={openAppointmentModal} className="btn promotion-appointment-button">
