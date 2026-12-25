@@ -33,11 +33,14 @@ const Services: React.FC = () => {
             <Link 
               key={service.id} 
               to={`/services/${service.id}`}
-              className="service-card"
+              className="service-list-item"
             >
-              <div className="service-icon">{service.icon}</div>
-              <h3 className="service-name">{service.name}</h3>
+              <div className="service-list-title">
+                <span className="service-icon" aria-hidden="true">{service.icon}</span>
+                <h3 className="service-name">{service.name}</h3>
+              </div>
               <p className="service-description">{service.description}</p>
+              <span className="service-list-arrow" aria-hidden="true">→</span>
             </Link>
           ))}
         </div>

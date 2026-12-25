@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import Button from '../../components/Button/Button'
 import { useAppointmentModal } from '../../components/Layout/Layout'
 import { servicesData } from '../../data/services'
-import newYearMarathonImage from '../../assets/images/backgrounds/new-year-marathon-2026.jpg'
 import './Home.css'
 
 const Home: React.FC = () => {
@@ -67,42 +66,6 @@ const Home: React.FC = () => {
               <Button href="/services" variant="outline" size="large">
                 Наши услуги
               </Button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* New Year promotion */}
-      <section className="promotion-section" aria-labelledby="new-year-marathon-title">
-        <div className="container">
-          <div className="promotion-card">
-            <div className="promotion-image-wrap">
-              <img
-                className="promotion-image"
-                src={newYearMarathonImage}
-                alt="Предновогодний марафон массажа в медицинской клинике «Амариллис»"
-              />
-            </div>
-            <div className="promotion-content">
-              <p className="promotion-eyebrow">Массаж · Амариллис 🎄</p>
-              <h2 id="new-year-marathon-title" className="promotion-title">Предновогодний марафон</h2>
-              <p className="promotion-dates">С 01 по 19 декабря 2026 года</p>
-              <p className="promotion-offer">
-                <strong>3 массажа + 1 массаж ног в подарок</strong>
-                <span>30 минут массажа ног — в подарок</span>
-              </p>
-              <p className="promotion-description">
-                Ваши ножки всё успеют и будут очень довольны. Необходима предварительная запись.
-              </p>
-              <div className="promotion-buttons">
-                <button onClick={openAppointmentModal} className="btn promotion-appointment-button">
-                  Записаться на массаж
-                </button>
-                <a className="promotion-phone" href="tel:+74956576870">
-                  ☎️ 8 (495) 657-68-70
-                </a>
-              </div>
-              <p className="promotion-address">г. Москва, Волгоградский просп., 183, корп. 2</p>
             </div>
           </div>
         </div>

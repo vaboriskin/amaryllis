@@ -7,6 +7,7 @@ import Services from './pages/Services/Services'
 import ServiceDetail from './pages/ServiceDetail/ServiceDetail'
 import Contacts from './pages/Contacts/Contacts'
 import PrivacyPolicy from './pages/PrivacyPolicy/PrivacyPolicy'
+import Prices from './pages/Prices/Prices'
 import Accessibility from './pages/Accessibility/Accessibility'
 import DoctorProfile from './pages/DoctorProfile/DoctorProfile'
 
@@ -24,6 +25,7 @@ function App() {
               <Route path="/patients" element={<Patients />} />
               <Route path="/services" element={<Services />} />
               <Route path="/services/:serviceId" element={<ServiceDetail />} />
+              <Route path="/prices" element={<Prices />} />
               <Route path="/contacts" element={<Contacts />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             </Routes>
